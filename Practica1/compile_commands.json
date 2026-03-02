@@ -1,0 +1,37 @@
+[
+ {
+ "directory": "C:/Users/Tester/OneDrive/Escritorio/Calidad",
+ "command": "g++ -c main.cpp",
+ "file": "main.cpp"
+ },
+
+ {
+ "directory": "C:/Users/Tester/OneDrive/Escritorio/Calidad",
+ "command": "g++ -c Areopuerto.cpp",
+ "file": "Areopuerto.cpp"
+ },
+
+ {
+ "directory": "C:/Users/Tester/OneDrive/Escritorio/Calidad",
+ "command": "g++ -c Areopuerto.h",
+ "file": "Areopuerto.h"
+ },
+
+ {
+ "directory": "C:/Users/Tester/OneDrive/Escritorio/Calidad",
+ "command": "g++ -c UTM.cpp",
+ "file": "UTM.cpp"
+ },
+
+{
+ "directory": "C:/Users/Tester/OneDrive/Escritorio/Calidad",
+ "command": "g++ -c UTM.h",
+ "file": "UTM.h"
+ },
+
+  {
+ "directory": "C:/Users/Tester/OneDrive/Escritorio/Calidad",
+ "command": "g++ -c VDinamico.h",
+ "file": "VDinamico.h"
+ }
+]
